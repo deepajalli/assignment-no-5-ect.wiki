@@ -27,8 +27,10 @@ Use an available name, and verify your Email before continuing.
 1. On the next screen, enter your website name or any keywords that describe it or any domain name of your preference.
 2. Choose the free name from the suggested ones.
 ![Choose Free Website Domain](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_3.png)
+
 3. On the next screen, click on **Start with a Free Website**.
 ![Start with Free Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_4.png)
+
 4. You will be redirected to your new site's dashboard, named **My Site**.
 ![My Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_5.png)
 
@@ -39,6 +41,7 @@ Use an available name, and verify your Email before continuing.
 2. Enter a title.
 3. Click on **Save Setting**.
 ![Site Title](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_7.png)
+
 4. Click on **Return to My Home**.
 
 
@@ -46,8 +49,10 @@ Use an available name, and verify your Email before continuing.
 
 1. Click on **pages > Add New** on the sidebar of the dashboard.
 ![Add New Page](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_8.png)
+
 2. Select a layout of your preference.
 ![Select Layout](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_9.png)
+
 3. Click on **Publish**
 ![Publish](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_10.png)
 
@@ -55,6 +60,7 @@ Use an available name, and verify your Email before continuing.
 
 1. Click on **Appearance > Menus**. 
 ![Menus](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_16.png)
+
 2. On the next screen, click on **Create New Menu**.
 3. Select menu location.
 4. give a name to your menu.
@@ -63,20 +69,23 @@ Use an available name, and verify your Email before continuing.
 
 ## How to Edit The Pages
 1. Go to the dashboard.
-2. Click on the Meatball Menu (Three dots) on the right side of the page. 
+2. Click on the Meatball Menu (Three dots) icon on the right side of the page. 
 3. Click on **Edit**.
 4. The pages have different blocks, click on any to start editing.
 5. click on the **Plus sign** to get more options or visit the sidebar. 
 ![Add Post Block](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_25.png)
+
 6. After editing click on **Update**to save the changes.
 
 ## How To Upload a Post
 1. Go to the dashboard.
 2. Click on **Post > Add New**.
 ![Add New Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_27.png)
+
 3. On the next screen add a title and start typing to get more options.
 ![Add Title and Description](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_28.png)
-4. you will find more options on the sidebar and by clicking the **Plus Sign**.
+
+4. You will find more options on the sidebar and by clicking the **Plus Sign**.
 5. Click on **Publish** to upload the post.
 
 ---
