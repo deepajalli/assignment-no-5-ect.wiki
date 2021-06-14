@@ -45,12 +45,16 @@ Use an available name, and verify your Email before continuing.
 ## How To Create a Page
 
 1. Click on **pages > Add New** on the sidebar of the dashboard.
+![Add New Page](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_8.png)
 2. Select a layout of your preference.
-4. Click on **Publish**
+![Select Layout](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_9.png)
+3. Click on **Publish**
+![Publish](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_10.png)
 
 ## How to Create a Menu
 
 1. Click on **Appearance > Menus**. 
+![Menus](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_16.png)
 2. On the next screen, click on **Create New Menu**.
 3. Select menu location.
 4. give a name to your menu.
@@ -59,17 +63,20 @@ Use an available name, and verify your Email before continuing.
 
 ## How to Edit The Pages
 1. Go to the dashboard.
-2. Click on the Meatball Menu (Three dots) at the right side of the pages. 
+2. Click on the Meatball Menu (Three dots) on the right side of the page. 
 3. Click on **Edit**.
-4. The pages has different blocks, click on any to start editing.
-5. click on the **Plus sign** to get more options or visit the side bar. 
+4. The pages have different blocks, click on any to start editing.
+5. click on the **Plus sign** to get more options or visit the sidebar. 
+![Add Post Block](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_25.png)
 6. After editing click on **Update**to save the changes.
 
 ## How To Upload a Post
 1. Go to the dashboard.
 2. Click on **Post > Add New**.
-3. On the next screen add a tittle and staart typing to get more options.
-4. you will find more options on the side bar and by clicling the **Plus Sign**.
+![Add New Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_27.png)
+3. On the next screen add a title and start typing to get more options.
+![Add Title and Description](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_28.png)
+4. you will find more options on the sidebar and by clicking the **Plus Sign**.
 5. Click on **Publish** to upload the post.
 
 ---
