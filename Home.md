@@ -9,13 +9,16 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 ## How to Create an Account
 1. Visit: [WordPress Website](https://wordpress.com/?aff=27964) 
 2. Click on **Start Your Website**.
+![Start your Website](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_1.png)
 3. Enter your Email address.
 4. Choose a user name.
 5. Create a password.
 6. Click on **Create Your Account**.
+![Create Account](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_2.png)
 ---
 **Note:**
-Use an available name.
+Use an available name, and verify your Email before continuing.
+
 
 ---
 
@@ -23,37 +26,57 @@ Use an available name.
 
 1. On the next screen, enter your website name or any keywords that describe it or any domain name of your preference.
 2. Choose the free name from the suggested ones.
+![Choose Free Website Domain](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_3.png)
 3. On the next screen, click on **Start with a Free Website**.
+![Start with Free Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_4.png)
 4. You will be redirected to your new site's dashboard, named **My Site**.
+![My Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_5.png)
 
 ## How to Name The Site
 
-1. Enter a title.
-2. Click on **Save Setting**.
-3. Click on **Return to The Checklist**.
+1. Click on **Name your Site** on My Site Page
+![Name your Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_6.png)
+2. Enter a title.
+3. Click on **Save Setting**.
+![Site Title](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_7.png)
+4. Click on **Return to My Home**.
+
 
 ## How To Create a Page
 
-1. Click on **Site > Pages** on the sidebar of the dashboard.
-2. Click on **Add The Pages**.
-3. Select a layout of your preference.
-4. Click on **Use Layout** on the top right.
-5. Click on **Publish**
+1. Click on **pages > Add New** on the sidebar of the dashboard.
+2. Select a layout of your preference.
+4. Click on **Publish**
 
 ## How to Create a Menu
 
-1. Click on **Design > Customize**. 
-2. On the next screen, click on **Menus > Create New Menu**.
-3. Give a name to your menu. 
-4. Choose menu location
-5. Click on **Next**
-6. Click on **Add Items**, add all the created pages.
+1. Click on **Appearance > Menus**. 
+2. On the next screen, click on **Create New Menu**.
+3. Select menu location.
+4. give a name to your menu.
+5. Click on **Add Items**, add all the created pages.
+6. Click on **Save Changes**
 
 ## How to Edit The Pages
-1. Go to the dashboard
-2. Click on the 
-3. 
+1. Go to the dashboard.
+2. Click on the Meatball Menu (Three dots) at the right side of the pages. 
+3. Click on **Edit**.
+4. The pages has different blocks, click on any to start editing.
+5. click on the **Plus sign** to get more options or visit the side bar. 
+6. After editing click on **Update**to save the changes.
 
+## How To Upload a Post
+1. Go to the dashboard.
+2. Click on **Post > Add New**.
+3. On the next screen add a tittle and staart typing to get more options.
+4. you will find more options on the side bar and by clicling the **Plus Sign**.
+5. Click on **Publish** to upload the post.
+
+---
+
+**NOTE**: You can edit the post later
+
+--- 
 
 
 
