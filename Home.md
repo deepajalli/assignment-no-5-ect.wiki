@@ -136,7 +136,7 @@ Use an available name, and verify your Email before continuing.
 
 5. Click on **Publish** to upload the post.
 
-
+![Publishing Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_35.png)
 
 **NOTE**: You can edit or delete the post later.
 
