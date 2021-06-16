@@ -59,12 +59,15 @@ Use an available name, and verify your Email before continuing.
 ## How To Create a Page
 
 1. Click on **pages > Add New** on the sidebar of the dashboard.
+
 ![Add New Page](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_8.png)
 
 2. Select a layout of your preference.
+
 ![Select Layout](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_9.png)
 
 3. Click on **Publish**
+
 ![Publish](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_10.png)
 
 ## How to Create a Menu
@@ -78,21 +81,23 @@ Use an available name, and verify your Email before continuing.
 
 3. Select menu location.
 4. give a name to your menu.
+5. Click on **next**.
 
 ![Menu Settings](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_30.png)
 
 5. Click on **Add Items**, add all the created pages.
-6. Click on **Save Changes**
+6. Click on **Save Changes**.
 
-
+![Adding Item To Menu](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_31.png)
 
 ## How to Edit The Pages
 1. Go to the dashboard.
 2. Click on the Meatball Menu (Three dots) icon on the right side of the page. 
 3. Click on **Edit**.
 4. The pages have different blocks, click on any to start editing.
-5. click on the **Plus sign** to get more options or visit the sidebar. 
-![Add Post Block](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_25.png)
+5. click on the **Plus sign** to get more options or visit the sidebar.
+ 
+
 
 6. After editing click on **Update**to save the changes.
 
