@@ -73,6 +73,9 @@ Use an available name, and verify your Email before continuing.
 ![Menus](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_16.png)
 
 2. On the next screen, click on **Create New Menu**.
+
+![How to create menu](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_29.png)
+
 3. Select menu location.
 4. give a name to your menu.
 5. Click on **Add Items**, add all the created pages.
