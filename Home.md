@@ -9,12 +9,16 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 ## How to Create an Account
 1. Visit: [WordPress Website](https://wordpress.com/?aff=27964) 
 2. Click on **Start Your Website**.
+
 ![Start your Website](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_1.png)
+
 3. Enter your Email address.
 4. Choose a user name.
 5. Create a password.
 6. Click on **Create Your Account**.
+
 ![Create Account](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_2.png)
+
 ---
 **Note:**
 Use an available name, and verify your Email before continuing.
@@ -26,20 +30,27 @@ Use an available name, and verify your Email before continuing.
 
 1. On the next screen, enter your website name or any keywords that describe it or any domain name of your preference.
 2. Choose the free name from the suggested ones.
+
 ![Choose Free Website Domain](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_3.png)
 
 3. On the next screen, click on **Start with a Free Website**.
+
 ![Start with Free Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_4.png)
 
-4. You will be redirected to your new site's dashboard, named **My Site**.
+4. You will be redirected to your new site's dashboard.
+5. For basic setup, complete the checkpoints listed under **Site Setup**.
+
 ![My Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_5.png)
 
 ## How to Name The Site
 
-1. Click on **Name your Site** on My Site Page
+1. Click on **Name your Site** on My Site Page.
+
 ![Name your Site](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_6.png)
+
 2. Enter a title.
 3. Click on **Save Setting**.
+
 ![Site Title](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_7.png)
 
 4. Click on **Return to My Home**.
@@ -66,6 +77,8 @@ Use an available name, and verify your Email before continuing.
 4. give a name to your menu.
 5. Click on **Add Items**, add all the created pages.
 6. Click on **Save Changes**
+
+
 
 ## How to Edit The Pages
 1. Go to the dashboard.
