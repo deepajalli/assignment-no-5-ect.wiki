@@ -94,6 +94,9 @@ Use an available name, and verify your Email before continuing.
 1. Go to the dashboard.
 2. Click on the Meatball Menu (Three dots) icon on the right side of the page. 
 3. Click on **Edit**.
+
+![Edit Pages](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_32.png)
+
 4. The pages have different blocks, click on any to start editing.
 5. click on the **Plus sign** to get more options or visit the sidebar.
  
