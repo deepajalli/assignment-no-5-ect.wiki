@@ -99,21 +99,21 @@ Use an available name, and verify your Email before continuing.
 
 4. The pages have different blocks, click on any to start editing.
 5. click on the **Plus sign** to get more options or visit the sidebar.
- 
-
-
 6. After editing click on **Update**to save the changes.
+
+![Update Page](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_34.png)
 
 ## How To Upload a Post
 1. Go to the dashboard.
 2. Click on **Post > Add New**.
+
 ![Add New Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_27.png)
 
 3. On the next screen add a title and start typing to get more options.
-![Add Title and Description](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_28.png)
-
 4. You will find more options on the sidebar and by clicking the **Plus Sign**.
 5. Click on **Publish** to upload the post.
+
+
 
 ---
 
