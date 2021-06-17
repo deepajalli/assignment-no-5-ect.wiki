@@ -16,24 +16,13 @@
 
 [How To Upload a Post](How-To-Upload-a-Post)
 
-
-
-
-
-
-
-
-
-
-
-
 # How to Publish Free Blog on WordPress
 
 This is technical documentation of how to publish a free blog on WordPress.
 
 ## Summary
 
-This documentation will outline the steps of publishing a free blog on WordPress.
+WordPress is the easiest and most popular software to build a website or create a blog. This documentation will outline the steps of publishing a free blog on WordPress.
 
 To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 
@@ -164,7 +153,9 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 
 4. You will find more options on the sidebar and by clicking the **Plus Sign**.
 
-5. Click on **Publish** to upload the post.
+5. Click on **Publish** to get the pre-publish checks. 
+
+6. Again click on **Publish** to upload the post. 
 
 ![Publishing Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_35.png)
 
