@@ -153,6 +153,8 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 
 4. You will find more options on the sidebar and by clicking the **Plus Sign**.
 
+
+
 5. Click on **Publish** to get the pre-publish checks. 
 
 6. Again click on **Publish** to upload the post. 
