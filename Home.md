@@ -46,7 +46,7 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ---
 
-**Note:** Use an available name, and verify your Email before continuing.
+**Note:** Use an available name, and verify your email before proceeding.
 
 ---
 
