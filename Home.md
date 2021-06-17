@@ -159,13 +159,13 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 
 6. Again click on **Publish** to upload the post. 
 
+![Publish Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_40.png)
 
 ---
 
 **NOTE**: You can edit or delete the post later.
 
 --- 
-
 ---
 
 **Tip**: You can access all the above-mentioned pages from the **Quick Links** given on the **My Home** page.
