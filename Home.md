@@ -4,17 +4,17 @@
 
 [How to Create an Account](#How-to-create-an-account) 
 
-[How to Get Domain](#How-to-Get-Domain)
+[How to Get a Domain](#How-to-Get-a-Domain)
 
 [How to Name The Site](#How-to-Name-The-Site)
 
 [How To Create a Page](#How-To-Create-a-Page)
 
-[How to Create a Menu](How-to-Create-a-Menu)
+[How to Create a Menu](#How-to-Create-a-Menu)
 
 [How to Edit The Pages](#How-to-Edit-The-Pages)
 
-[How To Upload a Post](How-To-Upload-a-Post)
+[How To Upload a Post](#How-To-Upload-a-Post)
 
 # How to Publish Free Blog on WordPress
 
