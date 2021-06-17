@@ -24,7 +24,7 @@ This is technical documentation of how to publish a free blog on WordPress.
 
 WordPress is the easiest and most popular software to build a website or create a blog. This documentation will outline the steps of publishing a free blog on WordPress.
 
-To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
+To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ## How to Create an Account
 
