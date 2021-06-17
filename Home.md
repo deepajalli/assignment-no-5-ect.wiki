@@ -153,13 +153,12 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 
 4. You will find more options on the sidebar and by clicking the **Plus Sign**.
 
-
+![Edit Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_39.png)
 
 5. Click on **Publish** to get the pre-publish checks. 
 
 6. Again click on **Publish** to upload the post. 
 
-![Publishing Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_35.png)
 
 ---
 
