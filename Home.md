@@ -137,7 +137,7 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 5. click on the **Plus sign** to get more options or visit the sidebar.
 
-6. After editing click on **Update**to save the changes.
+6. After editing click on **Update** to save the changes.
 
 ![Update Page](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_34.png)
 
