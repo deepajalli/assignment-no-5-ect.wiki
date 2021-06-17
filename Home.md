@@ -95,7 +95,7 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ![Select Layout](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_9.png)
 
-5. Click on **Publish**
+4. Click on **Publish**
 
 ![Publish](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_10.png)
 
@@ -117,9 +117,9 @@ To know more, visit: [WordPress Website](https://wordpress.com/?aff=27964)
 
 ![Menu Settings](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_30.png)
 
-5. Click on **Add Items**, add all the created pages.
+6. Click on **Add Items**, add all the created pages.
 
-6. Click on **Save Changes**.
+7. Click on **Save Changes**.
 
 ![Adding Item To Menu](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_31.png)
 
