@@ -56,8 +56,9 @@ To know more, visit:[WordPress Website](https://wordpress.com/?aff=27964)
 ![Create Account](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_2.png)
 
 ---
-**Note:**
-Use an available name, and verify your Email before continuing.
+
+**Note:** Use an available name, and verify your Email before continuing.
+
 ---
 
 ## How to Get a Domain
@@ -167,13 +168,17 @@ Use an available name, and verify your Email before continuing.
 
 ![Publishing Post](https://github.com/deepajalli/assignment-no-5-ect/blob/main/Screenshot_35.png)
 
+---
+
 **NOTE**: You can edit or delete the post later.
 
 --- 
 
 ---
 
-**Tip:** You can access all the above-mentioned pages from the **Quick Links** given on the **My Home ** page.
+**Tip**: You can access all the above-mentioned pages from the **Quick Links** given on the **My Home** page.
+
+---
  
 
 
